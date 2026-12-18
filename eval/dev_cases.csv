@@ -1,0 +1,9 @@
+record_id,why_chosen,true_class,true_type,predicted,top
+R109593,clear benign,benign,benign,benign,0.9999985650744028
+R121797,clear dos,dos,udp,dos,0.9999976068637978
+R151118,clear probe,probe,portscan_tcp,probe,0.9999993655254444
+R106303,clear bruteforce,bruteforce,ftp,bruteforce,0.9999990930871823
+R133917,uncertain correct (benign 0.51),benign,benign,benign,0.5060932726303289
+R114523,uncertain correct (dos 0.60),dos,syn,dos,0.5997685103736047
+R134409,missed attack (detector says benign),dos,udp,benign,0.4836423239813806
+R101874,wrong attack class,probe,portscan_tcp,bruteforce,0.9993738605421703

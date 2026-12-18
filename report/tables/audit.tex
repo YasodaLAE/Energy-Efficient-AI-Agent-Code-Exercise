@@ -1,0 +1,18 @@
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}llrlll@{}}
+\toprule
+Config & Case & Unsupported & Reasons & Alternatives ok & Certainty ok \\
+\midrule
+efficient & R050704 & 3/4 & N & no & no \\
+baseline & R018657 & 2/4 & P & no & no \\
+baseline & R050704 & 3/4 & I, P & no & no \\
+efficient & R039060 & 3/4 & I, N, S & no & no \\
+\midrule
+total &  & 11/16 (69\%) &  &  &  \\
+\bottomrule
+\end{tabular}
+\caption{Manual justification audit (small sample: four cases chosen to cover benign, attack and difficult flows). Reasons: N number or direction wrong, I value not in the cited evidence, P passage does not describe the claim, S contradicts the SHAP explanation.}
+\label{tab:audit}
+\end{table}

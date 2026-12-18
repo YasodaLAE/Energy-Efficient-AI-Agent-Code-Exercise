@@ -1,0 +1,51 @@
+config,record_id,group,true,detector,agent,certainty,latency_s,energy_j,unsupported_findings,findings,assessment_problems
+baseline,R017237,clear probe,probe,probe,probe,high,157.29,3877,3,4,
+baseline,R039060,missed attack (attack predicted benign),probe,benign,bruteforce,high,134.46,3235,0,4,suspected class bruteforce is not described by any finding
+baseline,R050704,clear benign,benign,benign,attack-unspecified,high,138.38,3335,1,4,decision attack but suspected_class or severity is none
+baseline,R000119,"uncertain dos (correct, top score < 0.7)",dos,dos,dos,high,156.76,3780,0,4,suspected class dos is not described by any finding
+baseline,R017612,clear bruteforce,bruteforce,bruteforce,bruteforce,high,144.81,3483,2,4,
+baseline,R020726,clear probe,probe,probe,probe,high,131.97,3169,1,4,
+baseline,R032157,clear bruteforce,bruteforce,bruteforce,bruteforce,high,140.94,3384,2,4,
+baseline,R018615,clear benign,benign,benign,benign,high,153.81,3675,0,4,
+baseline,R013872,"uncertain benign (correct, top score < 0.7)",benign,benign,bruteforce,high,119.32,2846,0,4,suspected class bruteforce is not described by any finding
+baseline,R052849,clear dos,dos,dos,dos,high,145.28,3467,0,4,suspected class dos is not described by any finding
+baseline,R043246,clear benign,benign,benign,probe,high,139.87,3326,0,4,
+baseline,R038962,clear bruteforce,bruteforce,bruteforce,bruteforce,high,151.22,3586,3,4,
+baseline,R024493,missed attack (attack predicted benign),dos,benign,bruteforce,high,165.95,3925,1,4,suspected class bruteforce is not described by any finding
+baseline,R017021,clear benign,benign,benign,bruteforce,high,155.8,3661,3,4,suspected class bruteforce is not described by any finding
+baseline,R018982,clear benign,benign,benign,attack-unspecified,high,129.18,3046,0,4,decision attack but suspected_class or severity is none
+baseline,R054718,wrong attack class,probe,bruteforce,bruteforce,high,147.19,3472,2,4,
+baseline,R049205,false alarm (benign predicted attack),benign,probe,probe,high,158.63,3813,2,4,
+baseline,R049583,wrong attack class,probe,dos,dos,high,150.93,3633,2,4,
+baseline,R021171,false alarm (benign predicted attack),benign,probe,probe,high,144.17,3468,0,4,
+baseline,R053188,"uncertain probe (correct, top score < 0.7)",probe,probe,probe,high,135.26,3258,1,4,
+baseline,R018657,clear dos,dos,dos,dos,high,145.08,3458,0,4,
+baseline,R016812,clear probe,probe,probe,probe,high,150.09,3612,1,4,
+baseline,R053178,missed attack (attack predicted benign),probe,benign,bruteforce,high,112.1,2687,0,3,suspected class bruteforce is not described by any finding
+baseline,R000446,wrong attack class,probe,dos,dos,high,143.49,3452,2,4,
+baseline,R029323,clear dos,dos,dos,dos,high,154.62,3723,0,4,
+efficient,R017237,clear probe,probe,probe,probe,high,63.74,1519,0,4,
+efficient,R039060,missed attack (attack predicted benign),probe,benign,bruteforce,high,53.76,1290,1,4,
+efficient,R050704,clear benign,benign,benign,benign,high,52.23,1252,0,4,
+efficient,R000119,"uncertain dos (correct, top score < 0.7)",dos,dos,dos,high,59.57,1427,1,4,suspected class dos is not described by any finding
+efficient,R017612,clear bruteforce,bruteforce,bruteforce,bruteforce,high,48.7,1162,0,4,
+efficient,R020726,clear probe,probe,probe,probe,high,52.81,1266,3,4,
+efficient,R032157,clear bruteforce,bruteforce,bruteforce,benign,high,43.71,1044,1,4,decision benign but an attack class or medium/high severity is given
+efficient,R018615,clear benign,benign,benign,benign,high,50.45,1208,1,4,
+efficient,R013872,"uncertain benign (correct, top score < 0.7)",benign,benign,benign,high,52.29,1254,1,4,
+efficient,R052849,clear dos,dos,dos,dos,high,52.14,1249,3,4,suspected class dos is not described by any finding
+efficient,R043246,clear benign,benign,benign,no_answer,,117.36,2829,0,0,final assessment is not valid JSON
+efficient,R038962,clear bruteforce,bruteforce,bruteforce,bruteforce,high,45.38,1073,1,3,suspected class bruteforce is not described by any finding
+efficient,R024493,missed attack (attack predicted benign),dos,benign,dos,high,56.29,1347,1,3,suspected class dos is not described by any finding
+efficient,R017021,clear benign,benign,benign,benign,high,50.05,1198,1,4,
+efficient,R018982,clear benign,benign,benign,benign,high,47.71,1138,0,4,
+efficient,R054718,wrong attack class,probe,bruteforce,benign,high,42.64,1018,1,3,decision benign but an attack class or medium/high severity is given
+efficient,R049205,false alarm (benign predicted attack),benign,probe,probe,high,53.01,1266,1,3,
+efficient,R049583,wrong attack class,probe,dos,dos,high,53.01,1265,2,4,suspected class dos is not described by any finding
+efficient,R021171,false alarm (benign predicted attack),benign,probe,probe,high,57.0,1350,3,4,
+efficient,R053188,"uncertain probe (correct, top score < 0.7)",probe,probe,probe,high,37.35,885,1,3,
+efficient,R018657,clear dos,dos,dos,dos,high,57.57,1374,0,4,
+efficient,R016812,clear probe,probe,probe,probe,high,58.78,1396,0,4,
+efficient,R053178,missed attack (attack predicted benign),probe,benign,benign,high,56.95,1360,0,4,
+efficient,R000446,wrong attack class,probe,dos,dos,high,62.26,1477,1,4,suspected class dos is not described by any finding
+efficient,R029323,clear dos,dos,dos,dos,high,68.61,1495,0,4,suspected class dos is not described by any finding

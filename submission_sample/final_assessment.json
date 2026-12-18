@@ -1,0 +1,43 @@
+{
+  "case_id": "R018657",
+  "investigation_id": "INV-R018657-qwen3_4b-instruct-2507-q4_K_M-20261213T150015Z",
+  "config": "baseline",
+  "alternatives": "none",
+  "certainty": "high",
+  "decision": "attack",
+  "key_findings": [
+    {
+      "claim": "The flow has a very long duration of 292.389 seconds, which is far above the benign median of 0.251827 seconds, indicating abnormal persistence.",
+      "evidence_ids": [
+        "C2.duration"
+      ]
+    },
+    {
+      "claim": "The flow sends 128 source packets, which is far above the benign median of 6 packets, suggesting excessive communication activity.",
+      "evidence_ids": [
+        "C2.src_pkts",
+        "C3.src_pkts"
+      ]
+    },
+    {
+      "claim": "The flow uses UDP on port 22, which is highly unusual as port 22 is typically used for SSH over TCP, and UDP usage on this port is rare and not typical of benign traffic.",
+      "evidence_ids": [
+        "C2.dst_port",
+        "C3.dst_port",
+        "ZEEK-history#p1",
+        "ZEEK-history#p2"
+      ]
+    },
+    {
+      "claim": "The connection state is S0, meaning the connection attempt was seen but no reply was received, which is consistent with a denial-of-service attempt by flooding the system with unsolicited requests.",
+      "evidence_ids": [
+        "C2.conn_state",
+        "ZEEK-conn_state#S0"
+      ]
+    }
+  ],
+  "limitations": "The destination byte count is zero, which may indicate a one-way connection, but this is not sufficient to rule out benign behavior; however, the combination of long duration, high packet count, and UDP on port 22 strongly suggests an attack.",
+  "recommended_response": "Block or rate-limit the source IP address associated with this flow to prevent further resource consumption or denial-of-service attempts.",
+  "severity": "high",
+  "suspected_class": "dos"
+}

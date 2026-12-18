@@ -1,0 +1,36 @@
+{
+  "per_model": {
+    "qwen3:1.7b v4": {
+      "correct": 6,
+      "validator_problems": 6
+    },
+    "qwen3:1.7b v5": {
+      "correct": 2,
+      "validator_problems": 10
+    },
+    "qwen3:4b-instruct-2507-q4_K_M v4": {
+      "correct": 4,
+      "validator_problems": 8
+    },
+    "qwen3:4b-instruct-2507-q4_K_M v5": {
+      "correct": 5,
+      "validator_problems": 2
+    }
+  },
+  "totals": {
+    "v4": {
+      "correct": 10,
+      "validator_problems": 14
+    },
+    "v5": {
+      "correct": 7,
+      "validator_problems": 12
+    }
+  },
+  "rule": {
+    "(1) v5 correct >= v4 correct + 2": false,
+    "(2) no model worse": false,
+    "(3) v5 validator problems <= v4": true
+  },
+  "adopt_v5": false
+}

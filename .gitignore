@@ -1,0 +1,26 @@
+# secrets
+kaggle.json
+.env
+
+# raw dataset (download from Kaggle, see README)
+Network_Dataset.csv
+data/raw/
+knowledge/raw/
+models/*.pkl
+models/*.joblib
+# the deployed detector and encoder are small and needed to run the agent without retraining
+!models/lgbm.joblib
+!models/encoder.joblib
+models/retrain/
+results/_ablation_model.joblib
+
+# environment and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# course brief (not ours to publish)
+Code_Exercise_*.pdf
+
+# personal working notes
+CLAUDE.md

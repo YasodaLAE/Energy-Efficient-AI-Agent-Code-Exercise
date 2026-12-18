@@ -1,0 +1,18 @@
+{
+  "trained_at": "2026-12-14T00:27:22+00:00",
+  "rows_train": 266435,
+  "train_seconds": 3.69,
+  "train_energy_joules": 112.9,
+  "data_preparation_seconds": 4.86,
+  "data_preparation_energy_joules": 125.7,
+  "encoding_seconds": 0.24,
+  "encoding_energy_joules": 6.3,
+  "energy_note": "machine-wide, sampled every 1 s: coarse for steps of a few seconds",
+  "energy_method": "CodeCarbon machine mode; CPU windows_emi (measured); RAM modelled (fixed W per GB)",
+  "model_file_kb": 1374.0,
+  "test_predictions_identical_to_saved": true,
+  "max_class_score_difference": 0.0,
+  "test_macro_f1": 0.9989649588230971,
+  "sha256_retrained": "1bd127382e1f",
+  "sha256_frozen": "1bd127382e1f"
+}

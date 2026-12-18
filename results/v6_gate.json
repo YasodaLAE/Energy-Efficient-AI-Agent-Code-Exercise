@@ -1,0 +1,30 @@
+{
+  "per_model": {
+    "qwen3:1.7b v4": {
+      "correct": 6,
+      "meaningful_alternatives": 0,
+      "validator_problems": 6
+    },
+    "qwen3:1.7b v6": {
+      "correct": 6,
+      "meaningful_alternatives": 8,
+      "validator_problems": 16
+    },
+    "qwen3:4b-instruct-2507-q4_K_M v4": {
+      "correct": 4,
+      "meaningful_alternatives": 0,
+      "validator_problems": 8
+    },
+    "qwen3:4b-instruct-2507-q4_K_M v6": {
+      "correct": 4,
+      "meaningful_alternatives": 8,
+      "validator_problems": 3
+    }
+  },
+  "rule": {
+    "(1) each model correct v6 >= v4": true,
+    "(2) each model meaningful alternatives >= 7/8": true,
+    "(3) validator problems v6 <= v4": false
+  },
+  "run_fresh_comparison": false
+}

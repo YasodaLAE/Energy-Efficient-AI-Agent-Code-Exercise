@@ -1,0 +1,258 @@
+{
+  "baseline": {
+    "cases": 25,
+    "accuracy_strict": 0.48,
+    "macro_f1_strict": 0.48737373737373735,
+    "false_positive_rate": 0.875,
+    "abstention_rate": 0,
+    "incomplete_rate": 0,
+    "coverage": 0.92,
+    "accuracy_on_decided": 0.5217391304347826,
+    "required_tools_complete_rate": 1,
+    "evidence_refs_resolved": 0.9953917050691244,
+    "unsupported_claim_rate": 0.26262626262626265,
+    "investigations_with_assessment_problems": 0.36,
+    "certainty_counts": {
+      "high": 25
+    },
+    "detector_accuracy_same_cases": 0.68,
+    "latency_seconds": {
+      "mean": 144.264,
+      "sd": 12.246528324386468,
+      "min": 112.1,
+      "max": 165.95
+    },
+    "prompt_tokens": {
+      "mean": 7812.48,
+      "sd": 306.2508932231872,
+      "min": 7047,
+      "max": 8236
+    },
+    "output_tokens": {
+      "mean": 616.52,
+      "sd": 31.211690117646626,
+      "min": 536,
+      "max": 665
+    },
+    "llm_calls": {
+      "mean": 6,
+      "sd": 0.0,
+      "min": 6,
+      "max": 6
+    },
+    "tool_calls": {
+      "mean": 4,
+      "sd": 0.0,
+      "min": 4,
+      "max": 4
+    },
+    "peak_ollama_rss_mb": {
+      "mean": 4118.92,
+      "sd": 243.05109257108884,
+      "min": 3431,
+      "max": 4506
+    },
+    "energy_joules": {
+      "mean": 3454.8247796397645,
+      "sd": 296.84916659498754,
+      "total": 86370.61949099411
+    },
+    "energy_method": [
+      "CodeCarbon machine mode; CPU windows_emi (measured); RAM modelled (fixed W per GB)"
+    ],
+    "agent_vs_detector": {
+      "agent_fixes_detector_error": 0,
+      "agent_breaks_correct_detector": 5,
+      "agrees_with_detector": 17
+    }
+  },
+  "efficient": {
+    "cases": 25,
+    "accuracy_strict": 0.64,
+    "macro_f1_strict": 0.6645833333333333,
+    "false_positive_rate": 0.25,
+    "abstention_rate": 0,
+    "incomplete_rate": 0.04,
+    "coverage": 0.96,
+    "accuracy_on_decided": 0.6666666666666666,
+    "required_tools_complete_rate": 1,
+    "evidence_refs_resolved": 0.9653179190751445,
+    "unsupported_claim_rate": 0.25274725274725274,
+    "investigations_with_assessment_problems": 0.4,
+    "certainty_counts": {
+      "high": 24
+    },
+    "detector_accuracy_same_cases": 0.68,
+    "latency_seconds": {
+      "mean": 55.7348,
+      "sd": 14.283744080597355,
+      "min": 37.35,
+      "max": 117.36
+    },
+    "prompt_tokens": {
+      "mean": 7399.44,
+      "sd": 382.81045753740847,
+      "min": 6220,
+      "max": 8345
+    },
+    "output_tokens": {
+      "mean": 463.12,
+      "sd": 178.25606749841646,
+      "min": 348,
+      "max": 1316
+    },
+    "llm_calls": {
+      "mean": 6.16,
+      "sd": 0.3666060555964672,
+      "min": 6,
+      "max": 7
+    },
+    "tool_calls": {
+      "mean": 4.16,
+      "sd": 0.3666060555964672,
+      "min": 4,
+      "max": 5
+    },
+    "peak_ollama_rss_mb": {
+      "mean": 3895.44,
+      "sd": 712.4144344410773,
+      "min": 2599,
+      "max": 4741
+    },
+    "energy_joules": {
+      "mean": 1325.6049138799324,
+      "sd": 341.8718061062949,
+      "total": 33140.12284699831
+    },
+    "energy_method": [
+      "CodeCarbon machine mode; CPU windows_emi (measured); RAM modelled (fixed W per GB)"
+    ],
+    "agent_vs_detector": {
+      "agent_fixes_detector_error": 1,
+      "agent_breaks_correct_detector": 2,
+      "agrees_with_detector": 20
+    }
+  },
+  "per_group": [
+    {
+      "group": "clear benign",
+      "config": "baseline",
+      "correct": 1,
+      "detector_correct": 5
+    },
+    {
+      "group": "clear benign",
+      "config": "efficient",
+      "correct": 4,
+      "detector_correct": 5
+    },
+    {
+      "group": "clear bruteforce",
+      "config": "baseline",
+      "correct": 3,
+      "detector_correct": 3
+    },
+    {
+      "group": "clear bruteforce",
+      "config": "efficient",
+      "correct": 2,
+      "detector_correct": 3
+    },
+    {
+      "group": "clear dos",
+      "config": "baseline",
+      "correct": 3,
+      "detector_correct": 3
+    },
+    {
+      "group": "clear dos",
+      "config": "efficient",
+      "correct": 3,
+      "detector_correct": 3
+    },
+    {
+      "group": "clear probe",
+      "config": "baseline",
+      "correct": 3,
+      "detector_correct": 3
+    },
+    {
+      "group": "clear probe",
+      "config": "efficient",
+      "correct": 3,
+      "detector_correct": 3
+    },
+    {
+      "group": "false alarm (benign predicted attack)",
+      "config": "baseline",
+      "correct": 0,
+      "detector_correct": 0
+    },
+    {
+      "group": "false alarm (benign predicted attack)",
+      "config": "efficient",
+      "correct": 0,
+      "detector_correct": 0
+    },
+    {
+      "group": "missed attack (attack predicted benign)",
+      "config": "baseline",
+      "correct": 0,
+      "detector_correct": 0
+    },
+    {
+      "group": "missed attack (attack predicted benign)",
+      "config": "efficient",
+      "correct": 1,
+      "detector_correct": 0
+    },
+    {
+      "group": "uncertain benign (correct, top score < 0.7)",
+      "config": "baseline",
+      "correct": 0,
+      "detector_correct": 1
+    },
+    {
+      "group": "uncertain benign (correct, top score < 0.7)",
+      "config": "efficient",
+      "correct": 1,
+      "detector_correct": 1
+    },
+    {
+      "group": "uncertain dos (correct, top score < 0.7)",
+      "config": "baseline",
+      "correct": 1,
+      "detector_correct": 1
+    },
+    {
+      "group": "uncertain dos (correct, top score < 0.7)",
+      "config": "efficient",
+      "correct": 1,
+      "detector_correct": 1
+    },
+    {
+      "group": "uncertain probe (correct, top score < 0.7)",
+      "config": "baseline",
+      "correct": 1,
+      "detector_correct": 1
+    },
+    {
+      "group": "uncertain probe (correct, top score < 0.7)",
+      "config": "efficient",
+      "correct": 1,
+      "detector_correct": 1
+    },
+    {
+      "group": "wrong attack class",
+      "config": "baseline",
+      "correct": 0,
+      "detector_correct": 0
+    },
+    {
+      "group": "wrong attack class",
+      "config": "efficient",
+      "correct": 0,
+      "detector_correct": 0
+    }
+  ]
+}

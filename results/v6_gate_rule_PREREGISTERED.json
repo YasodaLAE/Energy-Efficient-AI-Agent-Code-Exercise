@@ -1,0 +1,10 @@
+{
+  "written": "2026-12-14 before any v6 run",
+  "cases": "8 development cases (eval/dev_cases.csv)",
+  "rule": [
+    "each model: v6 correct >= v4 correct (abstain/no answer = wrong)",
+    "each model: meaningful alternatives (>=20 chars, not none/insufficient_evidence/no_match/n/a) in >= 7 of 8",
+    "total validator problems v6 <= v4"
+  ],
+  "if passed": "25 fresh test cases (seed 44, same group design, excluding eval/test_cases.csv, eval/dev_cases.csv and the 3 development-used test IDs); v4 AND v6, both configs; labelled post-hoc v6"
+}

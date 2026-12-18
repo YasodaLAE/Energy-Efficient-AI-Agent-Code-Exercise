@@ -1,0 +1,8 @@
+name,split,macro_f1,f1_benign,f1_bruteforce,f1_dos,f1_probe,benign_fpr,bruteforce_recall,train_seconds,train_energy_joules,model_file_kb,energy_method
+lgbm reference (as deployed),validation,0.9989,0.9994,0.9971,0.9996,0.9994,0.0,1.0,2.91,86.4,1374.0,CodeCarbon machine mode; CPU windows_emi (measured); RAM modelled (fixed W per GB)
+lgbm without class_weight,validation,0.9992,0.999,0.9985,0.9996,0.9995,0.00112,1.0,2.85,84.0,1375.2,CodeCarbon machine mode; CPU windows_emi (measured); RAM modelled (fixed W per GB)
+lgbm with src_port,validation,0.9999,0.9997,1.0,0.9999,0.9999,0.0,1.0,3.02,89.7,1378.6,CodeCarbon machine mode; CPU windows_emi (measured); RAM modelled (fixed W per GB)
+lgbm without dst_port,validation,0.9882,0.9978,0.9641,0.9966,0.9942,0.00239,0.9905,2.83,82.9,1370.9,CodeCarbon machine mode; CPU windows_emi (measured); RAM modelled (fixed W per GB)
+random forest 25 trees,validation,0.9995,0.9992,1.0,0.9995,0.9995,0.0,1.0,2.05,55.4,4327.3,CodeCarbon machine mode; CPU windows_emi (measured); RAM modelled (fixed W per GB)
+random forest 50 trees,validation,0.9996,0.9992,1.0,0.9995,0.9995,0.0,1.0,3.41,97.4,6532.6,CodeCarbon machine mode; CPU windows_emi (measured); RAM modelled (fixed W per GB)
+random forest 100 trees,validation,0.9996,0.9992,1.0,0.9995,0.9995,0.0,1.0,6.85,167.6,11252.6,CodeCarbon machine mode; CPU windows_emi (measured); RAM modelled (fixed W per GB)

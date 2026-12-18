@@ -1,0 +1,129 @@
+==== tonight start Sun 12/13/2026 21:19:50.63 ==== 
+---- 1 dev v5 
+qwen3:1.7b v5 R109593: complete, 58.5 s, tokens 7395, peak 2580 MB -> benign none high | validator problems 0
+qwen3:1.7b v5 R121797: complete, 57.4 s, tokens 7940, peak 2792 MB -> insufficient_evidence dos high | validator problems 1
+qwen3:1.7b v5 R151118: complete, 59.5 s, tokens 8011, peak 2986 MB -> insufficient_evidence probe high | validator problems 1
+qwen3:1.7b v5 R106303: complete, 42.9 s, tokens 8045, peak 3134 MB -> benign bruteforce high | validator problems 1
+qwen3:1.7b v5 R133917: complete, 50.7 s, tokens 7234, peak 3295 MB -> benign none high | validator problems 2
+qwen3:1.7b v5 R114523: complete, 59.2 s, tokens 7895, peak 3489 MB -> insufficient_evidence dos low | validator problems 1
+qwen3:1.7b v5 R134409: complete, 51.6 s, tokens 7468, peak 3555 MB -> insufficient_evidence bruteforce high | validator problems 3
+qwen3:1.7b v5 R101874: complete, 47.7 s, tokens 8730, peak 3722 MB -> insufficient_evidence bruteforce high | validator problems 1
+qwen3:4b-instruct-2507-q4_K_M v5 R109593: complete, 175.5 s, tokens 8376, peak 3737 MB -> benign none high | validator problems 0
+qwen3:4b-instruct-2507-q4_K_M v5 R121797: complete, 137.7 s, tokens 8654, peak 3450 MB -> attack dos high | validator problems 0
+qwen3:4b-instruct-2507-q4_K_M v5 R151118: complete, 132.1 s, tokens 8363, peak 3701 MB -> attack probe high | validator problems 0
+qwen3:4b-instruct-2507-q4_K_M v5 R106303: complete, 156.1 s, tokens 8490, peak 3820 MB -> attack bruteforce high | validator problems 0
+qwen3:4b-instruct-2507-q4_K_M v5 R133917: complete, 133.4 s, tokens 7786, peak 3801 MB -> benign none high | validator problems 0
+qwen3:4b-instruct-2507-q4_K_M v5 R114523: complete, 146.1 s, tokens 8596, peak 3711 MB -> attack probe high | validator problems 1
+qwen3:4b-instruct-2507-q4_K_M v5 R134409: complete, 139.4 s, tokens 8201, peak 3771 MB -> attack bruteforce high | validator problems 1
+qwen3:4b-instruct-2507-q4_K_M v5 R101874: complete, 152.9 s, tokens 8732, peak 3870 MB -> attack bruteforce high | validator problems 0
+---- 2 diagnostic self-test 
+DIAGNOSTIC efficient (qwen3:1.7b): retrieve_knowledge fails; 0 done, 1 to run
+R017237: attack probe certainty high, knowledge calls 0, passages cited []
+SELFTEST FAILED {'diagnostic': 'retrieve_knowledge unavailable', 'config': 'efficient', 'model': 'qwen3:1.7b', 'record_id': 'R017237', 'investigation_id': 'INV-R017237-qwen3_1.7b-20261213T161657Z', 'trace_file': 'C:\\Users\\Yaseema Rusiru\\Desktop\\assignment_nets\\traces\\INV-R017237-qwen3_1.7b-20261213T161657Z.jsonl', 'harness_status': 'complete', 'knowledge_calls_attempted': 0, 'passage_ids_cited': [], 'assessment': {'decision': 'attack', 'suspected_class': 'probe', 'severity': 'high', 'certainty': 'high', 'key_findings': [{'claim': 'The flow duration is 0.000102 seconds, which is significantly shorter than the median duration of benign traffic (0.251827 seconds).', 'evidence_ids': ['C2.duration', 'C2.duration']}, {'claim': 'The flow source bytes (0) is significantly lower than the median source bytes of benign traffic (84 bytes).', 'evidence_ids': ['C2.src_bytes', 'C2.src_bytes']}, {'claim': 'The flow destination bytes (0) is significantly lower than the median destination bytes of benign traffic (246 bytes).', 'evidence_ids': ['C2.dst_bytes', 'C2.dst_bytes']}, {'claim': 'The flow source IP bytes (88) is significantly lower than the median source IP bytes of benign traffic (324 bytes).', 'evidence_ids': ['C2.src_ip_bytes', 'C2.src_ip_bytes']}], 'alternatives': 'insufficient_evidence', 'limitations': 'The detector score does not prove the flow is an attack; the evidence is consistent but not definitive.', 'recommended_response': 'Further analysis is required to confirm the attack nature, including packet capture and protocol analysis.'}, 'latency_seconds': 49.95, 'peak_ollama_rss_mb': 2536, 'peak_python_rss_mb': 214, 'method': 'RSS sampled every 0.5 s with psutil', 'validation': {'valid': False, 'problems': ["required tools without a successful call: ['retrieve_knowledge']", 'suspected class probe is not described by any finding'], 'notes': []}, 'finished_at': '2026-12-13T16:17:47+00:00'}
+==== STOPPED: diagnostic self-test failed, see above. Steps 3-4 not run. Sun 12/13/2026 21:47:47.65 ==== 
+==== tonight start Sun 12/13/2026 21:49:50.03 ==== 
+---- 1 dev v5 
+skip (already done): qwen3:1.7b v5 R109593
+skip (already done): qwen3:1.7b v5 R121797
+skip (already done): qwen3:1.7b v5 R151118
+skip (already done): qwen3:1.7b v5 R106303
+skip (already done): qwen3:1.7b v5 R133917
+skip (already done): qwen3:1.7b v5 R114523
+skip (already done): qwen3:1.7b v5 R134409
+skip (already done): qwen3:1.7b v5 R101874
+skip (already done): qwen3:4b-instruct-2507-q4_K_M v5 R109593
+skip (already done): qwen3:4b-instruct-2507-q4_K_M v5 R121797
+skip (already done): qwen3:4b-instruct-2507-q4_K_M v5 R151118
+skip (already done): qwen3:4b-instruct-2507-q4_K_M v5 R106303
+skip (already done): qwen3:4b-instruct-2507-q4_K_M v5 R133917
+skip (already done): qwen3:4b-instruct-2507-q4_K_M v5 R114523
+skip (already done): qwen3:4b-instruct-2507-q4_K_M v5 R134409
+skip (already done): qwen3:4b-instruct-2507-q4_K_M v5 R101874
+---- 2 diagnostic self-test 
+DIAGNOSTIC efficient (qwen3:1.7b): retrieve_knowledge fails; 1 done, 0 to run
+SELFTEST PASSED {'diagnostic': 'retrieve_knowledge unavailable', 'config': 'efficient', 'model': 'qwen3:1.7b', 'record_id': 'R017237', 'investigation_id': 'INV-R017237-qwen3_1.7b-20261213T161842Z', 'trace_file': 'C:\\Users\\Yaseema Rusiru\\Desktop\\assignment_nets\\traces\\INV-R017237-qwen3_1.7b-20261213T161842Z.jsonl', 'harness_status': 'complete', 'knowledge_calls_attempted': 1, 'passage_ids_cited': [], 'assessment': {'decision': 'attack', 'suspected_class': 'probe', 'severity': 'high', 'certainty': 'high', 'key_findings': [{'claim': 'The flow duration is significantly shorter than the median duration of benign traffic (0.000102 vs 0.251827)', 'evidence_ids': ['C2.duration']}, {'claim': 'The number of bytes transmitted from the source IP is much lower than the median value for benign traffic (88 vs 324)', 'evidence_ids': ['C2.src_ip_bytes']}, {'claim': 'The destination port is specifically set to 42801, which is a suspicious value for benign traffic', 'evidence_ids': ['C2.dst_port']}], 'alternatives': 'none', 'limitations': 'tools did not provide sufficient evidence to confirm the attack definitively, but the combined evidence strongly suggests an attack involving probe behavior.', 'recommended_response': 'Further analysis is recommended to confirm the nature of the traffic and ensure no malicious activity is ongoing.'}, 'latency_seconds': 54.23, 'peak_ollama_rss_mb': 2609, 'peak_python_rss_mb': 215, 'method': 'RSS sampled every 0.5 s with psutil', 'validation': {'valid': False, 'problems': ["required tools without a successful call: ['retrieve_knowledge']", 'suspected class probe is not described by any finding'], 'notes': []}, 'finished_at': '2026-12-13T16:19:36+00:00'}
+---- 3 repeat 2 
+baseline (qwen3:4b-instruct-2507-q4_K_M), prompt v4, cases test_cases.csv, repeat 2: 0 done, 25 to run
+warm-up (model load) 13.6 s
+[codecarbon INFO @ 21:50:33] offline tracker init
+[codecarbon WARNING @ 21:50:33] Multiple instances of codecarbon are allowed to run at the same time.
+[1/25] R017237: complete, 217.45 s, 5101 J -> attack probe | validator problems 3
+[2/25] R039060: complete, 168.83 s, 4058 J -> attack bruteforce | validator problems 1
+[3/25] R050704: complete, 172.36 s, 4146 J -> attack none | validator problems 2
+[4/25] R000119: complete, 186.79 s, 4500 J -> attack dos | validator problems 1
+[5/25] R017612: complete, 175.24 s, 4221 J -> attack bruteforce | validator problems 2
+[6/25] R020726: complete, 151.88 s, 3631 J -> attack probe | validator problems 1
+[7/25] R032157: complete, 140.49 s, 3383 J -> attack bruteforce | validator problems 2
+[8/25] R018615: complete, 151.27 s, 3641 J -> benign none | validator problems 0
+[9/25] R013872: complete, 117.76 s, 2831 J -> attack bruteforce | validator problems 1
+[10/25] R052849: complete, 141.13 s, 3390 J -> attack dos | validator problems 1
+[11/25] R043246: complete, 136.77 s, 3296 J -> attack probe | validator problems 0
+[12/25] R038962: complete, 148.29 s, 3580 J -> attack bruteforce | validator problems 8
+[13/25] R024493: complete, 144.15 s, 3478 J -> attack bruteforce | validator problems 3
+[14/25] R017021: complete, 147.4 s, 3555 J -> attack bruteforce | validator problems 4
+[15/25] R018982: complete, 126.38 s, 3029 J -> attack none | validator problems 1
+[16/25] R054718: complete, 145.99 s, 3505 J -> attack bruteforce | validator problems 5
+[17/25] R049205: complete, 147.53 s, 3542 J -> attack probe | validator problems 2
+[18/25] R049583: complete, 145.6 s, 3471 J -> attack dos | validator problems 2
+[19/25] R021171: complete, 144.91 s, 3489 J -> attack probe | validator problems 0
+[20/25] R053188: complete, 133.68 s, 3228 J -> attack probe | validator problems 1
+[21/25] R018657: complete, 144.86 s, 3490 J -> attack dos | validator problems 0
+[22/25] R016812: complete, 151.42 s, 3651 J -> attack probe | validator problems 1
+[23/25] R053178: complete, 110.92 s, 2662 J -> attack bruteforce | validator problems 1
+[24/25] R000446: complete, 149.9 s, 3602 J -> attack dos | validator problems 2
+[25/25] R029323: complete, 150.16 s, 3596 J -> attack dos | validator problems 0
+finished 22:53:10
+efficient (qwen3:1.7b), prompt v4, cases test_cases.csv, repeat 2: 0 done, 25 to run
+warm-up (model load) 5.9 s
+[codecarbon INFO @ 22:54:00] offline tracker init
+[codecarbon WARNING @ 22:54:00] Multiple instances of codecarbon are allowed to run at the same time.
+[1/25] R017237: complete, 66.91 s, 1543 J -> attack probe | validator problems 0
+[2/25] R039060: complete, 53.08 s, 1267 J -> attack bruteforce | validator problems 1
+[3/25] R050704: complete, 51.68 s, 1236 J -> benign none | validator problems 0
+[4/25] R000119: complete, 57.6 s, 1380 J -> attack dos | validator problems 2
+[5/25] R017612: complete, 47.59 s, 1136 J -> attack bruteforce | validator problems 0
+[6/25] R020726: complete, 52.29 s, 1253 J -> attack probe | validator problems 3
+[7/25] R032157: complete, 44.15 s, 1053 J -> benign bruteforce | validator problems 3
+[8/25] R018615: complete, 50.04 s, 1199 J -> benign none | validator problems 1
+[9/25] R013872: complete, 51.46 s, 1232 J -> benign none | validator problems 1
+[10/25] R052849: complete, 51.32 s, 1229 J -> attack dos | validator problems 7
+[11/25] R043246: invalid_assessment, 115.93 s, 2799 J -> None None | validator problems 1
+[12/25] R038962: complete, 44.67 s, 1060 J -> attack bruteforce | validator problems 2
+[13/25] R024493: complete, 55.83 s, 1342 J -> attack dos | validator problems 3
+[14/25] R017021: complete, 51.05 s, 1221 J -> benign none | validator problems 1
+[15/25] R018982: complete, 47.79 s, 1141 J -> benign none | validator problems 0
+[16/25] R054718: complete, 43.17 s, 1029 J -> benign bruteforce | validator problems 3
+[17/25] R049205: complete, 52.6 s, 1256 J -> attack probe | validator problems 1
+[18/25] R049583: complete, 53.0 s, 1269 J -> attack dos | validator problems 3
+[19/25] R021171: complete, 55.41 s, 1329 J -> attack probe | validator problems 5
+[20/25] R053188: complete, 41.56 s, 986 J -> attack probe | validator problems 1
+[21/25] R018657: complete, 56.98 s, 1336 J -> attack dos | validator problems 0
+[22/25] R016812: complete, 58.59 s, 1399 J -> attack probe | validator problems 0
+[23/25] R053178: complete, 51.99 s, 1238 J -> benign none | validator problems 0
+[24/25] R000446: complete, 54.17 s, 1299 J -> attack dos | validator problems 2
+[25/25] R029323: complete, 57.99 s, 1376 J -> attack dos | validator problems 1
+finished 23:16:49
+---- 4 diagnostic 
+DIAGNOSTIC baseline (qwen3:4b-instruct-2507-q4_K_M): retrieve_knowledge fails; 0 done, 10 to run
+R017237: attack probe certainty high, knowledge calls 1, passages cited []
+R039060: attack bruteforce certainty high, knowledge calls 1, passages cited []
+R050704: attack none certainty high, knowledge calls 1, passages cited []
+R000119: attack dos certainty high, knowledge calls 1, passages cited []
+R017612: attack bruteforce certainty high, knowledge calls 1, passages cited []
+R013872: attack bruteforce certainty high, knowledge calls 1, passages cited []
+R052849: attack dos certainty high, knowledge calls 1, passages cited []
+R054718: attack bruteforce certainty high, knowledge calls 1, passages cited []
+R049205: attack probe certainty high, knowledge calls 1, passages cited []
+R053188: attack probe certainty high, knowledge calls 1, passages cited []
+DIAGNOSTIC efficient (qwen3:1.7b): retrieve_knowledge fails; 0 done, 10 to run
+R017237: attack probe certainty high, knowledge calls 1, passages cited []
+R039060: benign bruteforce certainty high, knowledge calls 1, passages cited []
+R050704: benign none certainty high, knowledge calls 1, passages cited []
+R000119: insufficient_evidence dos certainty low, knowledge calls 1, passages cited []
+R017612: attack bruteforce certainty high, knowledge calls 1, passages cited []
+R013872: benign bruteforce certainty high, knowledge calls 1, passages cited []
+R052849: attack dos certainty high, knowledge calls 1, passages cited []
+R054718: attack bruteforce certainty high, knowledge calls 1, passages cited []
+R049205: attack probe certainty high, knowledge calls 1, passages cited []
+R053188: benign probe certainty high, knowledge calls 1, passages cited []
+==== tonight end Sun 12/13/2026 23:42:05.67 ==== 

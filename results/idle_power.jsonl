@@ -1,0 +1,1 @@
+{"measured_at": "2026-12-13T14:03:39+00:00", "seconds": 60.1, "energy_kwh": 0.00019441746472234143, "avg_power_w": 11.65, "cpu_power_w": 2.1560023305633296, "ram_power_w": 10.0, "method": "CodeCarbon machine mode; CPU windows_emi (measured); RAM modelled (fixed W per GB)"}

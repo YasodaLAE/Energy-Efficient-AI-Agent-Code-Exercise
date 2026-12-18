@@ -1,0 +1,16 @@
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Configuration & Latency (s) & Energy (J) & Tokens in / out & LLM / tool calls & Peak mem. (GiB) \\
+\midrule
+baseline (repeat 1) & 144.3 $\pm$ 12.5 & 3{,}455 $\pm$ 303 & 7{,}812 / 617 & 6.0 / 4.0 & 4.4 \\
+baseline (repeat 2) & 150.0 $\pm$ 21.7 & 3{,}603 $\pm$ 506 & 7{,}812 / 617 & 6.0 / 4.0 & 4.5 \\
+efficient (repeat 1) & 55.7 $\pm$ 14.6 & 1{,}326 $\pm$ 349 & 7{,}399 / 463 & 6.2 / 4.2 & 4.6 \\
+efficient (repeat 2) & 54.7 $\pm$ 13.9 & 1{,}304 $\pm$ 336 & 7{,}399 / 463 & 6.2 / 4.2 & 4.4 \\
+\bottomrule
+\end{tabular}
+\caption{Resources per investigation over 25 cases (latency and energy mean $\pm$ sd; tokens and calls mean; tool time included). Energy is machine-wide (CPU measured, RAM modelled; idle level 11.7\,W). Peak memory: Ollama processes, maximum over the run. Token counts are identical in both repeats because the outputs were identical (temperature 0, fixed seed).}
+\label{tab:efficiency}
+\end{table}

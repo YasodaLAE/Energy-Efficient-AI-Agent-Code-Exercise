@@ -1,0 +1,26 @@
+record_id,group,group_size,true_class,true_type,predicted,top
+R017237,clear probe,22430,probe,portscan_tcp,probe,0.9999985817772185
+R039060,missed attack (attack predicted benign),10,probe,os_fingerprinting,benign,0.9351648404662704
+R050704,clear benign,6242,benign,benign,benign,0.9999973708662527
+R000119,"uncertain dos (correct, top score < 0.7)",7,dos,slowloris,dos,0.5429420549152056
+R017612,clear bruteforce,1363,bruteforce,ftp,bruteforce,0.9999989788156801
+R020726,clear probe,22430,probe,portscan_tcp,probe,0.9999930151157013
+R032157,clear bruteforce,1363,bruteforce,ftp,bruteforce,0.9999986614127355
+R018615,clear benign,6242,benign,benign,benign,0.9999970708328292
+R013872,"uncertain benign (correct, top score < 0.7)",6,benign,benign,benign,0.668184897695128
+R052849,clear dos,26812,dos,syn,dos,0.9992167206573708
+R043246,clear benign,6242,benign,benign,benign,0.9999740170784639
+R038962,clear bruteforce,1363,bruteforce,ssh,bruteforce,0.9999977168000621
+R024493,missed attack (attack predicted benign),10,dos,udp,benign,0.9582548576854911
+R017021,clear benign,6242,benign,benign,benign,0.9999667821271343
+R018982,clear benign,6242,benign,benign,benign,0.9999967423093832
+R054718,wrong attack class,20,probe,os_fingerprinting,bruteforce,0.9330413568827495
+R049205,false alarm (benign predicted attack),2,benign,benign,probe,0.6080181561231811
+R049583,wrong attack class,20,probe,os_fingerprinting,dos,0.9849391099312458
+R021171,false alarm (benign predicted attack),2,benign,benign,probe,0.9999408772181863
+R053188,"uncertain probe (correct, top score < 0.7)",2,probe,os_fingerprinting,probe,0.5949412994877112
+R018657,clear dos,26812,dos,udp,dos,0.9999970790059802
+R016812,clear probe,22430,probe,portscan_udp,probe,0.9999970857373104
+R053178,missed attack (attack predicted benign),10,probe,os_fingerprinting,benign,0.668184897695128
+R000446,wrong attack class,20,probe,os_fingerprinting,dos,0.9699394384820627
+R029323,clear dos,26812,dos,udp,dos,0.9999939693398592
