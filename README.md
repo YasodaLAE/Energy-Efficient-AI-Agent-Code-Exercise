@@ -23,7 +23,6 @@ CPU laptop through Ollama.
 | Path | Contents |
 |---|---|
 | `01_explore.ipynb` | data exploration, cleaning, split, detector training and test evaluation |
-| `00_llm_tool_test.ipynb` | early tool-calling test of candidate models |
 | `main/` | data preparation, detector training, agent tools and harness, validator, evaluation scripts |
 | `models/` | deployed detector `lgbm.joblib` (model ID `lgbm-1bd127382e1f`) and `encoder.joblib` |
 | `knowledge/` | knowledge collection (`passages.jsonl`, 54 passages) |

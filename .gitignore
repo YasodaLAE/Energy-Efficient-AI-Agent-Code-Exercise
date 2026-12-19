@@ -48,3 +48,5 @@ results/diagnostic_selftest_efficient_FAILED_design1.jsonl
 results/audit_views_tonight.txt
 reports/
 results/diagnostic_selftest_efficient.jsonl
+00_llm_tool_test.ipynb
+submission_sample/extra/
