@@ -29,7 +29,6 @@ CPU laptop through Ollama.
 | `results/` | predictions, benign reference, frozen configuration, evaluation and diagnostic results, audit |
 | `eval/` | development and test case lists; label files used only by the evaluation scripts |
 | `traces/` | JSONL execution trace of every investigation |
-| `start_eval.bat` | runs the full test evaluation on Windows; safe to restart, finished cases are skipped |
 
 ## Setup
 
