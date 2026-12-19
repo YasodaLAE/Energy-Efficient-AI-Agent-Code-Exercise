@@ -47,6 +47,13 @@ def incident_report(trace_path, check):
     return out
 
 
+def short(path):
+    """Path relative to the project folder, for printing."""
+    p = Path(path).resolve()
+    root = Path(__file__).resolve().parent.parent
+    return str(p.relative_to(root)) if p.is_relative_to(root) else str(p)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("record_id", nargs="?")
@@ -69,7 +76,7 @@ def main():
     report = incident_report(out["trace_file"], check)
     print(json.dumps({"investigation_id": out["investigation_id"], "status": out["status"],
                       "assessment": out["assessment"], "validator": check["problems"], "notes": check["notes"],
-                      "trace": out["trace_file"], "report": str(report)}, indent=2))
+                      "trace": short(out["trace_file"]), "report": short(report)}, indent=2))
     if args.rerun:
         old = next((e.get("assessment") for e in read_trace(args.rerun)[0] if e["event"] == "assessment"), None) or {}
         new = out["assessment"] or {}

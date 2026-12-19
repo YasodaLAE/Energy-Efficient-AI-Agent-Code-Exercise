@@ -62,6 +62,7 @@ python -m main.build_knowledge               # rebuild the knowledge collection
 python -m main.run_case R018657 --model qwen3:1.7b --prompt v4     # one investigation + incident report
 python -m main.run_case --rerun submission_sample/trace.jsonl      # rerun an investigation from its trace
 python -m main.validate submission_sample/trace.jsonl              # validate a trace
+python -m main.show_trace submission_sample/trace.jsonl            # print a trace step by step (or --latest)
 
 python -m main.run_eval --config baseline    # test evaluation (also: --config efficient, --repeat 2)
 python -m main.eval_metrics                  # metrics
