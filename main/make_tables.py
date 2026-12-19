@@ -135,7 +135,7 @@ def audit():
     a = pd.read_csv(RES / "audit.csv", dtype=str)
     a = a[a.unsupported.notna() & (a.unsupported != "")]
     body = []
-    for (cfg, rid), g in a.groupby(["config", "record_id"], sort=False):
+    for (rid, cfg), g in a.groupby(["record_id", "config"]):  # sorted by case ID
         u = g.unsupported.str.startswith("yes")
         reasons = sorted({c for v in g.unsupported[u] for c in v[v.find("(") + 1:v.find(")")].split("+")})
         body.append([cfg, tex(rid), f"{u.sum()}/{len(g)}", ", ".join(reasons) or "--",
@@ -145,7 +145,7 @@ def audit():
     table("audit", "llrlll", ["Config", "Case", "Unsupported", "Reasons", "Alternatives ok", "Certainty ok"], body,
           "Manual justification audit (small sample: four cases chosen to cover benign, attack and difficult flows). "
           "Reasons: N number or direction wrong, I value not in the cited evidence, P passage does not describe the claim, "
-          "S contradicts the SHAP explanation.", "tab:audit")
+          "S contradicts the SHAP explanation. R050704 was run under both configurations.", "tab:audit")
 
 
 def quality_energy_figure():
@@ -155,7 +155,7 @@ def quality_energy_figure():
     c = c[c.config == "baseline"]
     det_f1 = f1_score(c["true"], c["detector"], labels=CLASSES, average="macro", zero_division=0)
     pts = {cfg: (m[cfg]["energy_joules"]["mean"] / 1000, m[cfg]["macro_f1_strict"]) for cfg in CONFIGS}
-    tex = [r"\begin{figure}[h]", r"\centering", r"\begin{tikzpicture}",
+    tex = [r"\begin{figure}[!htb]", r"\centering", r"\begin{tikzpicture}",
            r"\begin{axis}[width=0.62\linewidth, height=5cm, xlabel={Energy per investigation (kJ)}, ylabel={Macro F1 (25 test cases)},",
            r"  xmin=0, xmax=4.5, ymin=0, ymax=1, grid=major, grid style={gray!20}]",
            rf"\addplot[dashed, gray] coordinates {{(0,{det_f1:.3f}) (4.5,{det_f1:.3f})}} node[pos=0.72, above, font=\footnotesize] {{detector alone}};"]

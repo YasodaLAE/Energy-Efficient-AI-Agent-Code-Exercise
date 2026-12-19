@@ -13,6 +13,8 @@ CPU laptop through Ollama.
 | Sample investigation (incident report, JSON assessment, trace) | `submission_sample/` |
 | Results per test case | `results/eval_cases_table.csv` |
 | Summary metrics | `results/eval_metrics.json` |
+| Raw resource and energy logs, both configs (per case: latency, tokens, calls, peak memory, energy) | `results/eval_baseline.jsonl`, `results/eval_efficient.jsonl` |
+| Prompts, generation settings, budgets, model digests | `results/config_freeze.json` |
 | Code | `main/` |
 | Commands | below |
 
@@ -28,7 +30,6 @@ CPU laptop through Ollama.
 | `results/` | predictions, benign reference, frozen configuration, evaluation and diagnostic results, audit |
 | `eval/` | development and test case lists; label files used only by the evaluation scripts |
 | `traces/` | JSONL execution trace of every investigation |
-| `reports/` | readable incident reports rendered from traces |
 | `start_eval.bat` | runs the full test evaluation on Windows; safe to restart, finished cases are skipped |
 
 ## Setup
@@ -45,8 +46,8 @@ ollama pull qwen3:1.7b
 
 | Config | Model | Size | Licence |
 |---|---|---|---|
-| baseline | `qwen3:4b-instruct-2507-q4_K_M` (digest `0edcdef34593...`) | 4.0B, Q4_K_M, 2.5 GB | Apache-2.0 |
-| efficient | `qwen3:1.7b` (digest `8f68893c685c...`) | 1.7B, Q4_K_M, 1.4 GB | Apache-2.0 |
+| baseline | [`qwen3:4b-instruct-2507-q4_K_M`](https://ollama.com/library/qwen3:4b-instruct-2507-q4_K_M) (digest `0edcdef34593...`); weights: [Qwen/Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) | 4.0B, Q4_K_M, 2.5 GB | Apache-2.0 |
+| efficient | [`qwen3:1.7b`](https://ollama.com/library/qwen3:1.7b) (digest `8f68893c685c...`); weights: [Qwen/Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) | 1.7B, Q4_K_M, 1.4 GB | Apache-2.0 |
 
 Prompts, generation settings, budgets and full digests: `results/config_freeze.json`.
 
@@ -73,7 +74,8 @@ python -m main.diagnostic_metrics
 ## Measurement
 
 Energy: CodeCarbon 3.3.3, whole machine; CPU measured (Windows energy interface), RAM modelled. The model is
-loaded once before timing. Peak memory: Ollama processes, sampled every 0.5 s.
+loaded once before timing. Peak memory: Ollama processes, sampled every 0.5 s. Detector setup is logged separately
+in `results/train_record.json`; idle machine power in `results/idle_power.jsonl`.
 
 ## Knowledge sources
 

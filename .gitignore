@@ -46,3 +46,5 @@ results/model_comparison_prompt_v1_qwen3-4b_thinking-leak.jsonl
 results/model_comparison_prompt_v2_test.jsonl
 results/diagnostic_selftest_efficient_FAILED_design1.jsonl
 results/audit_views_tonight.txt
+reports/
+results/diagnostic_selftest_efficient.jsonl
