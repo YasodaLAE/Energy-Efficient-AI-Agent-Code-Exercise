@@ -24,3 +24,25 @@ Code_Exercise_*.pdf
 
 # personal working notes
 CLAUDE.md
+
+# local backups of report drafts
+report/old_versions/
+HANDOVER.md
+REVIEW_HANDOVER.md
+
+# kept locally, not part of the submission repo
+report/
+*.pdf
+start_day2.bat
+start_dev_v5.bat
+start_optional.bat
+start_v6.bat
+start_tonight.bat
+results/dev_comparison_superseded.jsonl
+results/dev_v5_log.txt
+results/v6_log.txt
+results/model_comparison_prompt_v1.jsonl
+results/model_comparison_prompt_v1_qwen3-4b_thinking-leak.jsonl
+results/model_comparison_prompt_v2_test.jsonl
+results/diagnostic_selftest_efficient_FAILED_design1.jsonl
+results/audit_views_tonight.txt
